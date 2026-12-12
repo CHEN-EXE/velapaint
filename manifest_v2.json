@@ -5,13 +5,13 @@
     "name": "腕上画板",
     "description": "在手环上画画，绘制图片。\n支持导出绘制轨迹到手机同步器插件（暂未发布，测试中），由手机接管重绘生成图片，或通过上传图片资源，将图片插入到画板中。\n支持多位置文字，图形，箭头，普通画笔，一键清除或橡皮，导出，导入图片插入到画板中。\n首页可管理画板列表，长按可删除画板。进入画板后需进行渲染，此时将常亮显示。\n*受手环性能限制，绘画或渲染画板时可能会强制重启，此为Vela正常现象\n*获取Beta优先体验资格/提交反馈前往Q群1137539957",
     "preview": [
-      "media/3.png",
+      "media/腕上画板 (1).png",
       "media/device-1796568291295.png",
       "media/device-1796568301875.png",
-      "media/4.png"
+      "media/腕上画板 (2).png"
     ],
     "icon": "media/paimticon.png",
-    "cover": "media/2.png",
+    "cover": "media/腕上画板.png",
     "author": [
       {
         "name": "qyhOH",
