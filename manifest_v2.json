@@ -28,14 +28,26 @@
   ],
   "downloads": {
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.naoh.paint.release.1.0.0（2）.rpk",
-      "versionCode": 1
+      "version": "1.1.0",
+      "file_name": "downloads/腕上画板-9Pro性能版.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "修复：\n画板菜单点击按钮错位问题\n调整颜色后无法生效只能返回重进的问题\n改进：\n关于页面显示完整信息\n同步器页面连接插件（插件测试中暂未发布）\n压缩占用\n支持10Pro"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.naoh.paint.release.1.0.0（2）.rpk",
-      "versionCode": 1
+      "version": "1.1.0",
+      "file_name": "downloads/腕上画板-9Pro性能版.rpk",
+      "versionCode": 2,
+      "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "修复：\n画板菜单点击按钮错位问题\n调整颜色后无法生效只能返回重进的问题\n改进：\n关于页面显示完整信息\n同步器页面连接插件（插件测试中暂未发布）\n压缩占用\n支持10Pro"
+        }
+      ]
     }
   },
   "ext": {}
